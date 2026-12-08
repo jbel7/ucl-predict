@@ -1218,22 +1218,6 @@
 },
 {
  "model": "project.playerranking",
- "pk": 82,
- "fields": {
-  "api_id": 214533,
-  "player_name": "Fermín López",
-  "team": 5,
-  "position": "MID",
-  "season": "2026-27",
-  "goals": 1,
-  "assists": 2,
-  "penalties": 0,
-  "matches_played": 5,
-  "updated_at": "2026-11-25T17:00:46.018Z"
- }
-},
-{
- "model": "project.playerranking",
  "pk": 83,
  "fields": {
   "api_id": 7848,
