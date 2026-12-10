@@ -874,10 +874,10 @@
   "position": "FWD",
   "season": "2026-27",
   "goals": 3,
-  "assists": 0,
+  "assists": 1,
   "penalties": 0,
   "matches_played": 6,
-  "updated_at": "2026-12-09T20:27:09.556Z"
+  "updated_at": "2026-12-10T22:17:53.984Z"
  }
 },
 {
@@ -1018,10 +1018,10 @@
   "position": "FWD",
   "season": "2026-27",
   "goals": 3,
-  "assists": 1,
+  "assists": 2,
   "penalties": 0,
   "matches_played": 4,
-  "updated_at": "2026-12-09T20:27:09.554Z"
+  "updated_at": "2026-12-10T22:17:53.983Z"
  }
 },
 {
@@ -1209,11 +1209,11 @@
   "team": 4,
   "position": "MID",
   "season": "2026-27",
-  "goals": 2,
+  "goals": 3,
   "assists": 1,
   "penalties": 0,
   "matches_played": 6,
-  "updated_at": "2026-12-09T20:27:09.563Z"
+  "updated_at": "2026-12-10T22:17:53.986Z"
  }
 },
 {
@@ -1225,11 +1225,11 @@
   "team": 1,
   "position": "FWD",
   "season": "2026-27",
-  "goals": 2,
+  "goals": 3,
   "assists": 2,
   "penalties": 0,
   "matches_played": 6,
-  "updated_at": "2026-12-09T20:27:09.564Z"
+  "updated_at": "2026-12-10T22:17:53.987Z"
  }
 },
 {
@@ -1257,11 +1257,11 @@
   "team": 3,
   "position": "MID",
   "season": "2026-27",
-  "goals": 2,
+  "goals": 3,
   "assists": 1,
   "penalties": 0,
   "matches_played": 6,
-  "updated_at": "2026-12-09T20:27:09.562Z"
+  "updated_at": "2026-12-10T22:17:53.985Z"
  }
 },
 {
